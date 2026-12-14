@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    display: flex;
+    padding: 60px;
+    justify-content: center;
+}
+
+.logo{
+    width: 150px;
+    height: 30px;
+}
+
+h1{
+    font-size: 100px;
+}
+
+p{
+    color: rgb(75, 5, 16);
+    margin-bottom: 20px;
+}
+
+button{
+    background-color: transparent;
+    color: pink;
+    border: 2px solid pink;
+    padding: 10px 20px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+
+.pink {
+    color: #6f5151;
+}
+
+.hero{
+    height: 500px;
+}
